@@ -1,6 +1,6 @@
 # gpt-image-bridge
 
-Generate images with OpenAI's **GPT Image 2.5** from a CLI coding agent by bridging through the [`codex` CLI](https://github.com/openai/codex). Uses your ChatGPT subscription — **no API key required, no per-image billing.**
+Generate images with OpenAI's **GPT Image 2.6** from a CLI coding agent by bridging through the [`codex` CLI](https://github.com/openai/codex). Uses your ChatGPT subscription — **no API key required, no per-image billing.**
 
 > Using a Google AI / Gemini subscription instead? See [`nano-banana-bridge`](https://github.com/oakplank/nano-banana-bridge) for Google's Nano Banana 3 through the Antigravity CLI (`agy`).
 
@@ -12,7 +12,7 @@ Works with any design skill (like the [`image-taste-frontend`](https://github.co
 
 This adds image generation to coding agents through a thin bash wrapper that shells out to `codex exec`, calls its `image_generation` tool using your existing ChatGPT authentication, and copies the PNG where you asked. Your agent then reads the PNG back into context.
 
-OpenAI's [Images 2.5 announcement](https://openai.com/index/introducing-chatgpt-images-2-5/) includes availability in Codex. The bridge uses the image model provided by Codex; it does not select or verify a particular backend model. The executable is still named `gpt-image-2` for compatibility with existing installs and scripts. That filename does not pin generation to GPT Image 2.
+OpenAI's [Images 2.6 announcement](https://openai.com/index/introducing-images-2-6/) includes availability in Codex. The bridge uses the image model provided by Codex; it does not select or verify a particular backend model. The executable is still named `gpt-image-2` for compatibility with existing installs and scripts. That filename does not pin generation to GPT Image 2.
 
 ```
 your agent ──shell──▶ gpt-image-2 wrapper ──codex exec──▶ image_generation
@@ -76,7 +76,7 @@ Read the PNG back afterward to check the result.
 Drop the block below into your Claude Code session (or any shell-capable AI agent) and it will install the skill for you, verify prereqs, and offer a smoke test.
 
 ```
-Please install the gpt-image-bridge skill from https://github.com/oakplank/gpt-image-bridge so I can generate images with GPT Image 2.5 through Codex and my ChatGPT subscription.
+Please install the gpt-image-bridge skill from https://github.com/oakplank/gpt-image-bridge so I can generate images with GPT Image 2.6 through Codex and my ChatGPT subscription.
 
 1. Check that the `codex` CLI is installed and logged in:
      codex login status
